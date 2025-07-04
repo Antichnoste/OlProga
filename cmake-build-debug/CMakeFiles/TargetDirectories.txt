@@ -1,0 +1,3 @@
+C:/Users/karag/CLionProjects/OlProga/cmake-build-debug/CMakeFiles/OlProga.dir
+C:/Users/karag/CLionProjects/OlProga/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/karag/CLionProjects/OlProga/cmake-build-debug/CMakeFiles/rebuild_cache.dir
