@@ -7,10 +7,11 @@
 
 #include <deque>
 #include <set>
+#include <vector>
 
 using namespace std;
 
-void proofer_code () {
+void proofer_code() {
     deque <int> P;
     int n = 1; // кол-во вершин в дереве
 
@@ -33,7 +34,7 @@ void proofer_code () {
         }
     }
 
-    vector <set<int>> tree(n);
+    vector<set<int>> tree(n);
 
     for (int i = 0; i < n-1; i++) {
         int leaf = *leaves.begin();
