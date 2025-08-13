@@ -19,7 +19,4 @@ using ll = long long;
 using namespace std;
 
 int main() {
-    while (true) {
-        Sense_Of_Beauty();
-    }
 }
