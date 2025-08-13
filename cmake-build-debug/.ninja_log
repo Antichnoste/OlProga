@@ -1,12 +1,15 @@
 # ninja log v6
-58	3068	7767341822186462	CMakeFiles/OlProga.dir/main.cpp.obj	2c72c1edc007f454
-3068	3300	7767341852278554	OlProga.exe	7f88b556d6ffd202
+6	1097	7767914989924883	CMakeFiles/OlProga.dir/main.cpp.obj	2c72c1edc007f454
+1097	1435	7767915000831714	OlProga.exe	8a279cd6b7644636
 31	1390	7740555001735875	CMakeFiles/OlProga.dir/Proofer_Code.cpp.obj	bb512050a514a75b
 22	1666	7760099872602410	CMakeFiles/OlProga.dir/Conductors.cpp.obj	ec386458fd464c10
 6	648	7748933639709207	CMakeFiles/OlProga.dir/hierarchy.cpp.obj	5d5415376cae227d
 10	806	7761866875347667	CMakeFiles/OlProga.dir/The_Most_Difficult_Number.cpp.obj	5905ee6d878ffb41
-3	297	7767345785367970	build.ninja	44238e65ac86d66d
+3	297	7767918827925897	build.ninja	44238e65ac86d66d
 6	913	7765606251392319	CMakeFiles/OlProga.dir/Protective_Backup_System.cpp.obj	ce6753be9aceaff2
-7	899	7767347869321697	CMakeFiles/OlProga.dir/main.cpp.obj	2c72c1edc007f454
 12	2890	7767347869368176	CMakeFiles/OlProga.dir/Freedom_Of_Choice.cpp.obj	6afcfa9fcd77535a
-2890	3359	7767347898152993	OlProga.exe	8a279cd6b7644636
+7	863	7767920719524748	CMakeFiles/OlProga.dir/main.cpp.obj	2c72c1edc007f454
+12	994	7767920719575710	CMakeFiles/OlProga.dir/Sense_Of_Beauty.cpp.obj	ad0e0809c7a496d4
+995	1315	7767920729397685	OlProga.exe	f12599eb472ddd9a
+7	782	7767920974791481	CMakeFiles/OlProga.dir/main.cpp.obj	2c72c1edc007f454
+782	1059	7767920982541701	OlProga.exe	f12599eb472ddd9a

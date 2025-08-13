@@ -16,4 +16,6 @@ add_executable(OlProga main.cpp
         Protective_Backup_System.h
         Freedom_Of_Choice.cpp
         Freedom_Of_Choice.h
+        Sense_Of_Beauty.cpp
+        Sense_Of_Beauty.h
 )
