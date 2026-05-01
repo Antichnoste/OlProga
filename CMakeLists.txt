@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.30)
+cmake_minimum_required(VERSION 3.28)
 project(OlProga)
 
 set(CMAKE_CXX_STANDARD 20)
@@ -19,3 +19,13 @@ add_executable(OlProga main.cpp
         Sense_Of_Beauty.cpp
         Sense_Of_Beauty.h
 )
+
+file(GLOB_RECURSE TIMUS_SOLUTION_SOURCES CONFIGURE_DEPENDS
+        "${CMAKE_CURRENT_SOURCE_DIR}/solutions/*/main.cpp"
+)
+
+foreach(solution_src ${TIMUS_SOLUTION_SOURCES})
+    get_filename_component(solution_dir ${solution_src} DIRECTORY)
+    get_filename_component(solution_name ${solution_dir} NAME)
+    add_executable(${solution_name} ${solution_src})
+endforeach()
