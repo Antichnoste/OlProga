@@ -21,21 +21,24 @@ CMake создает отдельный executable для каждой папк�
 
 Пример сборки (из каталога сборки):
 
+```bash
 cmake -S . -B build
-
 cmake --build build
+```
 
 ## Запуск
 
 После сборки в папке build появляются исполняемые файлы по ID задач.
 
 WSL:
-
+```bash
 ./build/timus-XXXX < tests/timus-XXXX.in > tests/timus-XXXX.out
+```
 
 Windows PowerShell:
-
+```powershell
 \build\timus-XXXX.exe < tests\timus-XXXX.in > tests\timus-XXXX.out
+```
 
 ## Примечания
 
